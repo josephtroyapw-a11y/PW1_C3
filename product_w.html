@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<style>
+    a{
+        text-decoration: none;
+        color: black;
+    }
+    a:hover{
+        color: blue;
+    }
+</style>
+<body>
+<div class="container">
+    <!-- <h1>Halo, dunia!</h1> -->
+    <section id="menu">
+        <nav class="navbar navbar-expand-lg fixed-top" style="background-color: azure;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Bosu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <!-- <li class="nav-item">
+                <a class="nav-link" href="#">Contact Us</a>
+                </li> -->
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Item
+                </a>
+                <ul class="dropdown-menu" style="background-color: azure;">
+                    <li><a class="dropdown-item" href="product_p.html">Identity</a></li>
+                    <li><a class="dropdown-item" href="product_w.html">Ego</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="index.html#produk">Produk Kami</a></li>
+                </ul>
+                </li>
+                <li class="nav-item"4>
+                <a class="nav-link" href="index.html#kontak">Contact Us</a>
+                </li>
+                <!-- <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                </li> -->
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            </div>
+        </div>
+        </nav>
+    </section>
+    <br><br><br>
+    <section id="Produk">
+        <h2 align = 'center'>Produk Kami</h2>
+        <div class="container text-center">
+            <div class="row row-cols-4">
+                <div class="col"><img src="IMG/egodon.jpg" alt="" width="100%" class="border border-warning border-3"></div>
+                <div class="col"><img src="IMG/egoyisang.jpg" alt="" width="100%" class="border border-black border-3"></div>
+                <div class="col"><img src="IMG/egofaust.jpg" alt="" width="100%" class="border border-secondary border-3"></div>
+                <div class="col"><img src="IMG/egohonglu.jpg" alt="" width="100%" class="border border-info border-3"></div>
+            </div>
+        </div>
+    </section>
+    <br><br><br>
+    <section id="footer">
+        <nav class="navbar" style="background-color: azure;" >
+        <div class="container-fluid justify-content-center">
+            <span class="navbar-brand mb-0 h1">Copyright &copy; 2025 PWeb C3</span>
+        </div>
+        </nav>
+    </section>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
